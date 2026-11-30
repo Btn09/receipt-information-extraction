@@ -1,0 +1,26 @@
+{
+  "Qwen2.5-VL 7B (sıfır eğitim)": {
+    "isaretlenen_oran": 0.14,
+    "hatali_fis_orani": 0.92,
+    "hatalilarin_yakalanan_orani": 0.15217391304347827,
+    "toplami_yanlislarin_yakalanan_orani": 0.0,
+    "isaretlilerde_gercek_hata": 1.0,
+    "isaretsizlerde_hata": 0.9069767441860465
+  },
+  "Donut, yayınlanan CORD modeli": {
+    "isaretlenen_oran": 0.2,
+    "hatali_fis_orani": 0.46,
+    "hatalilarin_yakalanan_orani": 0.3695652173913043,
+    "toplami_yanlislarin_yakalanan_orani": 0.0,
+    "isaretlilerde_gercek_hata": 0.85,
+    "isaretsizlerde_hata": 0.3625
+  },
+  "Donut, kendi ince ayarım": {
+    "isaretlenen_oran": 0.21,
+    "hatali_fis_orani": 0.5,
+    "hatalilarin_yakalanan_orani": 0.36,
+    "toplami_yanlislarin_yakalanan_orani": 0.7142857142857143,
+    "isaretlilerde_gercek_hata": 0.8571428571428571,
+    "isaretsizlerde_hata": 0.4050632911392405
+  }
+}

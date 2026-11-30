@@ -1,0 +1,2450 @@
+[
+ {
+  "menu": {
+   "cnt": "2",
+   "nm": "- TICKET CP",
+   "num": "901016",
+   "price": "60,000",
+   "unitprice": "60.000"
+  },
+  "sub_total": {
+   "subtotal_price": "60.000",
+   "tax_price": "5.455"
+  },
+  "total": {
+   "creditcardprice": "60.000",
+   "menuqty_cnt": "2.00",
+   "total_price": "60.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "J.STB PROMO",
+    "price": "17500"
+   },
+   {
+    "nm": "Y.B.BAT",
+    "price": "46000"
+   },
+   {
+    "nm": "Y.BASO PROM",
+    "price": "27500"
+   }
+  ],
+  "total": {
+   "cashprice": "91000",
+   "total_price": "91000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "DOSMINE MT (L)",
+    "price": "24,000"
+   },
+   {
+    "nm": "COCONUT JELLY (L)",
+    "price": "4,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "28,000"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "72,000",
+   "menuqty_cnt": "1",
+   "total_price": "28.000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1X",
+   "nm": "DONAT GULA",
+   "price": "11,000",
+   "unitprice": "@11000"
+  },
+  "sub_total": {
+   "subtotal_price": "11,000"
+  },
+  "total": {
+   "cashprice": "11,000",
+   "menuqty_cnt": "1.00xITEMs",
+   "total_price": "11,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "ICE BLAOKCOFFE",
+    "price": "82,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "AVOCADO COFFEE",
+    "price": "67.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "CHIKEN KATSU FF",
+    "price": "51,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "194,000"
+  },
+  "total": {
+   "cashprice": "178,600",
+   "total_price": "194,000"
+  }
+ },
+ {
+  "menu": {
+   "nm": "TRAD KY TOAST CARTE",
+   "price": "28.182"
+  },
+  "sub_total": {
+   "subtotal_price": "28.182",
+   "tax_price": "2.818"
+  },
+  "total": {
+   "cashprice": "31.000",
+   "total_price": "31.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "EGG TART",
+    "price": "13,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "CHOCO CUS ARD PASTRY",
+    "price": "24,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "REDBEAN BIREAD",
+    "price": "9,000"
+   }
+  ],
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "4,000",
+   "total_price": "46,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "Kupon 15",
+    "price": "100,000"
+   },
+   {
+    "nm": "ADD CHICKEN BOX",
+    "price": "909"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "100,909",
+   "tax_price": "10,091"
+  },
+  "total": {
+   "cashprice": "Rp. 111,000",
+   "total_price": "111,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "[REG] BLACK SAKURA",
+   "price": "45,455",
+   "sub": [
+    {
+     "cnt": "1",
+     "nm": "COOKIE DOH SAUCES",
+     "price": "0"
+    },
+    {
+     "cnt": "1",
+     "nm": "NATA DE COCO",
+     "price": "0"
+    }
+   ]
+  },
+  "sub_total": {
+   "discount_price": "0",
+   "subtotal_price": "45,455",
+   "tax_price": "4,545"
+  },
+  "total": {
+   "creditcardprice": "50,000",
+   "total_price": "50,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Bumbu Kaldu Ayam",
+   "price": "36000",
+   "unitprice": "36000"
+  },
+  "sub_total": {
+   "subtotal_price": "36000"
+  },
+  "total": {
+   "cashprice": "50000",
+   "changeprice": "14000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1 x",
+   "nm": "CINNAMON SUGAR",
+   "price": "17,000",
+   "unitprice": "17,000"
+  },
+  "sub_total": {
+   "subtotal_price": "17,000"
+  },
+  "total": {
+   "cashprice": "20,000",
+   "changeprice": "3,000",
+   "total_price": "17,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "BANABERRY FRESH CREAM CAK",
+   "price": "230,000"
+  },
+  "total": {
+   "cashprice": "230,000",
+   "changeprice": "0",
+   "total_price": "230,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "0571-1854 BLUS WANITA",
+   "price": "0",
+   "unitprice": "@120,000"
+  },
+  "total": {
+   "changeprice": "0",
+   "creditcardprice": "120,000",
+   "menuqty_cnt": "(3 item)",
+   "total_price": "120,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "BASO KUAH",
+    "price": "43.636",
+    "unitprice": "43.636"
+   },
+   {
+    "cnt": "1",
+    "nm": "A.MINERAL GELAS",
+    "price": "3.000",
+    "unitprice": "3.000"
+   }
+  ],
+  "sub_total": {
+   "tax_price": "51,300"
+  },
+  "total": {
+   "cashprice": "52,000",
+   "changeprice": "700",
+   "total_price": "51,300"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "RedVelvet Cheese Slc",
+    "price": "38,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Chicken Baked Rice",
+    "price": "55,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Fish n Chips",
+    "price": "65,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mushroom Soup",
+    "price": "35,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Chamoville",
+    "price": "25,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Iced Tea",
+    "price": "20,000"
+   }
+  ],
+  "sub_total": {
+   "service_price": "17,650",
+   "subtotal_price": "238,000",
+   "tax_price": "25,585"
+  },
+  "total": {
+   "cashprice": "200,000",
+   "changeprice": "18,565",
+   "total_price": "281,435"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Lemon Tea (L)",
+    "price": "25.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Caramel Small",
+    "price": "38.000"
+   }
+  ],
+  "total": {
+   "cashprice": "70.000",
+   "changeprice": "7.000",
+   "total_price": "63.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "LONGAN",
+    "price": "0"
+   },
+   {
+    "cnt": "1",
+    "nm": "ROASTED ALMOND",
+    "price": "0"
+   },
+   {
+    "cnt": "1",
+    "nm": "MANGGO",
+    "price": "0"
+   },
+   {
+    "cnt": "1",
+    "nm": "MINERAL WATER (bundling) 5k",
+    "price": "4,545"
+   }
+  ],
+  "sub_total": {
+   "discount_price": "0",
+   "tax_price": "6,364"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "30,000",
+   "total_price": "70,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Gobbin's Mace",
+    "price": "25,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Moxarelia Hot",
+    "price": "38,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Dog",
+    "price": "14,000",
+    "sub": {
+     "nm": "Chili Pepper"
+    }
+   },
+   {
+    "cnt": "1",
+    "nm": "Croquette",
+    "price": "14,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Croquette"
+   },
+   {
+    "cnt": "1",
+    "nm": "Plastik Amook",
+    "price": "0",
+    "sub": {
+     "cnt": "1",
+     "nm": "Plastik Putih",
+     "price": "0"
+    }
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "91,000"
+  },
+  "total": {
+   "creditcardprice": "Rp. 91,000",
+   "total_price": "91,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Propolis Cair",
+   "price": "156000",
+   "unitprice": "156000"
+  },
+  "total": {
+   "cashprice": "156000",
+   "changeprice": "Rp. 0",
+   "total_price": "156000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "4",
+    "nm": "AMBUSH DBL CHS",
+    "price": "60000"
+   },
+   {
+    "cnt": "10",
+    "nm": "AMBUSH CHS BUR 10000Q"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "160000",
+   "tax_price": "16000"
+  },
+  "total": {
+   "total_price": "176000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "cashew nuts chkn",
+    "price": "64,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "garlic pepper beef",
+    "price": "79,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "red curry beef",
+    "price": "69,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "phad thai",
+    "price": "64,500"
+   },
+   {
+    "cnt": "4",
+    "nm": "steamed rice",
+    "price": "47,600"
+   }
+  ],
+  "sub_total": {
+   "service_price": "17,908",
+   "subtotal_price": "325,600",
+   "tax_price": "34,351"
+  },
+  "total": {
+   "total_price": "377,859"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "NASI GOR SFD TLR",
+    "price": "Rp 35.000",
+    "unitprice": "35.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "ES TEH TAWAR",
+    "price": "Rp 3.000",
+    "unitprice": "3.000"
+   }
+  ],
+  "total": {
+   "cashprice": "Rp 50.000",
+   "changeprice": "Rp 12.000",
+   "total_price": "Rp 38.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "[MD] SOFT STEAMED CHEESEC",
+    "price": "20,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "[MD] SOFT STEAMED CHOCOCA",
+    "price": "20,000"
+   }
+  ],
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "60,000",
+   "total_price": "40,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "6",
+    "nm": "TWIST DONUT",
+    "price": "54,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "REDBEAN BREAD",
+    "price": "9,000"
+   }
+  ],
+  "total": {
+   "cashprice": "70,000",
+   "changeprice": "7,000",
+   "total_price": "63,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "x2",
+    "nm": "5001-Corn Flakes Cookies",
+    "price": "Rp.56.000",
+    "unitprice": "Rp.56.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "5003-Chokoreto Cookies",
+    "price": "Rp.62.000",
+    "unitprice": "Rp.62.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "6002-Plastic Bag Medium"
+   }
+  ],
+  "total": {
+   "creditcardprice": "118.000",
+   "menuqty_cnt": "3",
+   "total_price": "Rp. 118.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "TWIST STRAWBERRY DONUT",
+    "price": "10,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "TLJ CROQUETTE",
+    "price": "17,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "POTATO PEPPER BAGEL",
+    "price": "16,000"
+   }
+  ],
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "7,000",
+   "total_price": "43,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Cap Cay Nasi Cap Porsi B",
+    "price": "65.000",
+    "sub": {
+     "nm": "esar"
+    },
+    "unitprice": "65.000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Minuman",
+    "price": "2.000",
+    "unitprice": "4.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Fu Yung Hai",
+    "price": "65.000",
+    "unitprice": "65.000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "Rp 138.000"
+  },
+  "total": {
+   "cashprice": "Rp 138.000",
+   "changeprice": "Rp 0",
+   "total_price": "Rp 138.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "PKT AYAM",
+    "price": "33,000"
+   },
+   {
+    "nm": "GULAI OTAK",
+    "price": "23,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "56,000",
+   "tax_price": "5,600"
+  },
+  "total": {
+   "creditcardprice": "61,600",
+   "menuqty_cnt": "2.00",
+   "total_price": "61,600"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "SAMGYOPSAL",
+    "price": "194,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "SUL LUNG TANG",
+    "price": "75,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "MAKOLI",
+    "price": "100,000"
+   }
+  ],
+  "sub_total": {
+   "discount_price": "0",
+   "service_price": "18,450",
+   "subtotal_price": "369,000",
+   "tax_price": "38,745"
+  },
+  "total": {
+   "total_price": "426,195"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "COLD OCHA",
+    "price": "10,909"
+   },
+   {
+    "cnt": "1",
+    "nm": "BCA PROMO",
+    "price": "54,455",
+    "sub": [
+     {
+      "cnt": "1",
+      "nm": ":-ABURA UDON SPICY",
+      "price": "0"
+     },
+     {
+      "cnt": "1",
+      "nm": ":-KAKE UDON",
+      "price": "0"
+     }
+    ]
+   },
+   {
+    "cnt": "1",
+    "nm": "SKEWERED SHUMAI",
+    "price": "12,727"
+   },
+   {
+    "cnt": "1",
+    "nm": "SKEWERED TOFU ROLL",
+    "price": "12,727"
+   },
+   {
+    "cnt": "1",
+    "nm": "EBI TEMPURA",
+    "price": "13,636"
+   },
+   {
+    "cnt": "1",
+    "nm": "KITSUNE UDON (KIDS)",
+    "price": "28,182"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "132,636",
+   "tax_price": "13,264"
+  },
+  "total": {
+   "creditcardprice": "[145,900]",
+   "total_price": "145,900"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "3",
+   "nm": "Kupon 3",
+   "price": "28,636"
+  },
+  "sub_total": {
+   "subtotal_price": "28,636",
+   "tax_price": "2,864"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "18,500",
+   "total_price": "31,500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "SALMON PESTO",
+    "price": "85,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "SALMON PESTO",
+    "price": "85,500"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "-85,500",
+   "tax_price": "18,126"
+  },
+  "total": {
+   "total_price": "113,886"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "THAI ICED GREEN TEA",
+   "price": "24.000",
+   "unitprice": "@24.000"
+  },
+  "sub_total": {
+   "subtotal_price": "24.000"
+  },
+  "total": {
+   "cashprice": "50.000",
+   "changeprice": "26.000",
+   "total_price": "24.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "GRILLED BABY POTATO ( R",
+    "price": "50,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "HOT TUNA",
+    "price": "67,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "HOT TUNA",
+    "price": "67,000"
+   }
+  ],
+  "sub_total": {
+   "discount_price": "-67,000",
+   "service_price": "11,070",
+   "subtotal_price": "117,500",
+   "tax_price": "19,557"
+  },
+  "total": {
+   "total_price": "148,127"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "5",
+    "nm": "Ash Chick Sambal Matah",
+    "price": "75.000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Jamur Goreng",
+    "price": "10.000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "85.000",
+   "tax_price": "8.500"
+  },
+  "total": {
+   "cashprice": "100.000",
+   "changeprice": "6.500",
+   "total_price": "93.500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "TWIST DONUT",
+    "price": "18,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "BANANA DONUT",
+    "price": "11,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "CREAMCHEESE BREAD",
+    "price": "13,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "FRANKFRUT SAUSAGE ROLL",
+    "price": "12,000"
+   }
+  ],
+  "total": {
+   "cashprice": "104,000",
+   "changeprice": "50,000",
+   "total_price": "54,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "XXL Crspy Chicken",
+   "price": "40,000",
+   "sub": {
+    "cnt": "1",
+    "nm": "- Sedang",
+    "price": "0"
+   }
+  },
+  "sub_total": {
+   "subtotal_price": "40,000"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "60,000",
+   "menuqty_cnt": "1",
+   "total_price": "40,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Popcorn Salt (S)",
+   "price": "20.000"
+  },
+  "total": {
+   "cashprice": "50.000",
+   "changeprice": "30.000",
+   "total_price": "20.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "XLB Org Pork 10x",
+    "price": "78,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Sicito Babi",
+    "price": "65,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Hotplate Tahu",
+    "price": "58,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "DF Fish Fillet Garic",
+    "price": "108,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "LM Pork Belly",
+    "price": "88,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Siew Mai",
+    "price": "38,800"
+   },
+   {
+    "cnt": "5",
+    "nm": "Kwan Yin Cup",
+    "price": "50,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Herbal Jelly",
+    "price": "38,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Onde-Onde",
+    "price": "38,000"
+   }
+  ],
+  "sub_total": {
+   "service_price": "60,394",
+   "subtotal_price": "42,135",
+   "tax_price": "38,000"
+  },
+  "total": {
+   "total_price": "561,800"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": {
+     "price": "1,944,000",
+     "unitprice": "243.000"
+    },
+    "nm": "DISKON: (20%)",
+    "price": "1,555,200"
+   },
+   {
+    "nm": "HPL500 RICE CASE 7L W/CUP",
+    "num": "HPLS00",
+    "price": "975,000",
+    "unitprice": "195,000"
+   },
+   {
+    "nm": "HPLT'S4DD LUNCH BOX 3P DON",
+    "price": "972,000"
+   }
+  ]
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "Shack Lestari All",
+    "price": "54,000",
+    "unitprice": "27,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "mer,Daging,abon,keju,cokelat,dll",
+    "unitprice": "14,000"
+   }
+  ],
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "32,000",
+   "total_price": "63,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "Chicken Maryland",
+    "price": "47619.00"
+   },
+   {
+    "nm": "Cappuccino (Hot/Iced)",
+    "price": "30303.00"
+   },
+   {
+    "nm": "Niaga Lychee Juice",
+    "price": "34632.00"
+   },
+   {
+    "nm": "Cafe Latte",
+    "price": "30303.00"
+   },
+   {
+    "nm": "Hot Chocolate Marshmallo",
+    "price": "30303.00"
+   },
+   {
+    "nm": "Chicken Cesar Salad",
+    "price": "43290.00"
+   },
+   {
+    "nm": "Mineral Water",
+    "price": "12987.00"
+   },
+   {
+    "nm": "Lychee/Peach/Lemon/ Mango",
+    "price": "12987.00"
+   },
+   {
+    "nm": "Chicken Maryland",
+    "price": "47619.00"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "486910.00"
+  },
+  "total": {
+   "creditcardprice": "365000.00",
+   "total_price": "365000.00"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Chicken HCC. 1Pcs",
+   "price": "15.000"
+  },
+  "sub_total": {
+   "subtotal_price": "15,000",
+   "tax_price": "1.500"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "33,500",
+   "menuqty_cnt": "1",
+   "total_price": "16,500"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "6",
+   "nm": "Cheese Tart",
+   "price": "165000.00",
+   "sub": [
+    {
+     "nm": "Box of 6"
+    },
+    {
+     "nm": "PP Carrier"
+    }
+   ]
+  },
+  "sub_total": {
+   "subtotal_price": "Rp 165000.00",
+   "tax_price": "Rp 15000.00"
+  },
+  "total": {
+   "cashprice": "Rp 200000.00",
+   "changeprice": "Rp 35000.00",
+   "total_price": "Rp 165000.00"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Combo 1",
+   "price": "30,000"
+  },
+  "total": {
+   "cashprice": "50.000",
+   "changeprice": "20.000",
+   "total_price": "30.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Lemon Tea (L).",
+    "price": "25.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mike & Ike Original",
+    "price": "28.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mike & Berry",
+    "price": "28.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Roti Keju Manis.",
+    "price": "7.000"
+   }
+  ],
+  "total": {
+   "cashprice": "88.000",
+   "changeprice": "0",
+   "total_price": "88.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1X",
+    "nm": "S-Bubble Milk Tea",
+    "price": "20,000",
+    "sub": {
+     "nm": "100%"
+    },
+    "unitprice": "@20,000"
+   },
+   {
+    "cnt": "1X",
+    "nm": "S-Caramel Milk Tea",
+    "price": "20,000",
+    "sub": {
+     "nm": "100%"
+    },
+    "unitprice": "@20,000"
+   }
+  ],
+  "total": {
+   "cashprice": "40,000",
+   "changeprice": "0",
+   "total_price": "40,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": {
+     "price": "45,000.00"
+    },
+    "nm": "PLASTIC BAG RED CENTRAL SI",
+    "price": "0.00",
+    "unitprice": "0.00"
+   },
+   {
+    "cnt": "1",
+    "price": "18,000.00"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "18,000.00"
+  },
+  "total": {
+   "creditcardprice": "63,000.00",
+   "menuqty_cnt": "3",
+   "total_price": "63,000.00"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1X",
+   "nm": "S-Hazelnut KOI Cafe",
+   "price": "25,000",
+   "sub": [
+    {
+     "nm": "25%"
+    },
+    {
+     "nm": "Less Ice"
+    }
+   ],
+   "unitprice": "@25,000"
+  },
+  "sub_total": {
+   "subtotal_price": "22,728",
+   "tax_price": "2,272"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "75,000",
+   "total_price": "25,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Ptgs Eggtart",
+    "price": "12,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Choco Melt",
+    "price": "11,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "23,000"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "27,000",
+   "menuqty_cnt": "2",
+   "menutype_cnt": "2",
+   "total_price": "23,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "SpcPrice Caudburry",
+   "price": "17,727"
+  },
+  "sub_total": {
+   "subtotal_price": "17,727",
+   "tax_price": "1,773"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "80,500",
+   "total_price": "19,500"
+  }
+ },
+ {
+  "menu": {
+   "cnt": {
+    "price": "42,274",
+    "sub": {
+     "nm": "MEDAN"
+    },
+    "nm": "SEAFOOD"
+   },
+   "nm": "(TA) KWETTIAW SEAFOOD",
+   "price": "42,274"
+  },
+  "sub_total": {
+   "etc": "11",
+   "subtotal_price": {
+    "nm": "TTEMS:8",
+    "price": "30,365"
+   },
+   "tax_price": "334,000"
+  },
+  "total": {
+   "total_price": "334,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "THAI ICED TEA",
+    "price": "20.000",
+    "unitprice": "@20.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "THAI ICED TEA",
+    "price": "20.000",
+    "unitprice": "@20.000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "40.000"
+  },
+  "total": {
+   "cashprice": "100.000",
+   "changeprice": "60.000",
+   "total_price": "40.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Pecel Komplit + Nasi",
+    "price": "42.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "SOTO KUDUS",
+    "price": "47.000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Mineral Water",
+    "price": "18.000"
+   }
+  ],
+  "sub_total": {
+   "service_price": "5.350",
+   "subtotal_price": "107.000",
+   "tax_price": "11.235"
+  },
+  "total": {
+   "menuqty_cnt": "4",
+   "total_price": "123.585"
+  }
+ },
+ {
+  "menu": {
+   "nm": "KACANG MERAH",
+   "price": "10,000"
+  },
+  "sub_total": {
+   "subtotal_price": "10,000"
+  },
+  "total": {
+   "cashprice": "10,000",
+   "total_price": "10,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "APPLE CINNAMON PASTRY",
+    "price": "22,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "ROYAL CHEESE TART",
+    "price": "32,000"
+   }
+  ],
+  "total": {
+   "creditcardprice": "54,000",
+   "total_price": "54,000"
+  }
+ },
+ {
+  "menu": {
+   "nm": "AIR MINERAL",
+   "price": "8,181"
+  },
+  "sub_total": {
+   "subtotal_price": "8,181",
+   "tax_price": "818"
+  },
+  "total": {
+   "cashprice": "10,000",
+   "changeprice": "1,001",
+   "total_price": "8,999"
+  }
+ },
+ {
+  "menu": {
+   "nm": "ICED TT",
+   "price": "20,000"
+  },
+  "total": {
+   "cashprice": "22,000",
+   "total_price": "42,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "PHO BO TAI",
+   "price": "55,000"
+  },
+  "sub_total": {
+   "subtotal_price": "100,000",
+   "tax_price": "55,000"
+  },
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "39,500",
+   "total_price": "55,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Udang Telur Asin - Regular",
+    "price": "47,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "Kailan 2 Rasa",
+    "price": "45,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mantau - 2 pcs",
+    "price": "25,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Sweet Tea",
+    "price": "16,000"
+   },
+   {
+    "cnt": "7",
+    "nm": "Nasi Putih",
+    "price": "42,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mantau - 3 pcs",
+    "price": "37,500"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "618,490",
+   "tax_price": "61,849"
+  },
+  "total": {
+   "total_price": "680,500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": {
+     "price": "1.250",
+     "unitprice": "1.250"
+    },
+    "nm": ")"
+   },
+   {
+    "nm": ")",
+    "unitprice": "25.000"
+   },
+   {
+    "cnt": "2x"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "26.250"
+  },
+  "total": {
+   "creditcardprice": "26.250",
+   "total_price": "26.250"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1X",
+    "discountprice": "-2 600",
+    "nm": "TALAM UNGU",
+    "price": "6,500",
+    "unitprice": "6,500"
+   },
+   {
+    "cnt": "1X",
+    "discountprice": "-3,200",
+    "nm": "AREM - AREM",
+    "price": "8,000",
+    "unitprice": "3000"
+   },
+   {
+    "cnt": "2X",
+    "discountprice": "-7.200",
+    "nm": "LEMPER",
+    "price": "18,000",
+    "unitprice": "9000"
+   },
+   {
+    "cnt": "1X",
+    "nm": "MIKA SEDANG",
+    "price": "0",
+    "unitprice": "0"
+   },
+   {
+    "cnt": "1X",
+    "nm": "PLASTIK KECIL",
+    "price": "0",
+    "unitprice": "0"
+   },
+   {
+    "cnt": "1X",
+    "nm": "TEH KOTAK",
+    "price": "5,000",
+    "unitprice": "5000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "24,500"
+  },
+  "total": {
+   "creditcardprice": "24,500",
+   "menuqty_cnt": "7.00",
+   "total_price": "24,500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "XXI Java Tea (M)",
+    "price": "18.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Combo 2",
+    "price": "30.000"
+   }
+  ],
+  "total": {
+   "cashprice": "50.000",
+   "changeprice": "2.000",
+   "total_price": "48.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "x2",
+    "nm": "Kopi Susu Kampung.",
+    "price": "19.000",
+    "sub": {
+     "nm": "Ice"
+    }
+   },
+   {
+    "cnt": {
+     "price": "0"
+    },
+    "nm": "Kopi Susu Kampung.",
+    "price": "38.000",
+    "sub": {
+     "nm": "Ice"
+    }
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "57.000"
+  },
+  "total": {
+   "cashprice": "60.000",
+   "changeprice": "3.000",
+   "total_price": "57.000"
+  }
+ },
+ {
+  "menu": {
+   "nm": "SINGLE SCOOP",
+   "price": "16.000"
+  },
+  "total": {
+   "cashprice": "50.000",
+   "changeprice": "34.000",
+   "total_price": "16.000"
+  }
+ },
+ {
+  "menu": {
+   "nm": "ubur Polos + Telur",
+   "price": "13.000",
+   "unitprice": "13.000"
+  },
+  "sub_total": {
+   "subtotal_price": "13.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "PILLOW DURIA",
+    "price": "36,364"
+   },
+   {
+    "nm": "PLASTIK 25",
+    "price": "0"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "36,364",
+   "tax_price": "3,636"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "10,000",
+   "total_price": "40,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "x2",
+   "nm": "2005-CHEESE JOHN",
+   "price": "9.500,00",
+   "unitprice": "9.500,00"
+  },
+  "total": {
+   "cashprice": "9.500,00",
+   "menuqty_cnt": "1",
+   "total_price": "9.500,00"
+  }
+ },
+ {
+  "menu": {
+   "nm": "ICED TT",
+   "price": "20,000"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "30,000",
+   "total_price": "20,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "[MD] SOFT MORNING ROLL",
+    "price": "18,000"
+   },
+   {
+    "cnt": "2",
+    "nm": "REAL HONEY PANCAKE BREAD",
+    "price": "20,000"
+   },
+   {
+    "cnt": "4",
+    "nm": "CUSTARD BRIOCHE",
+    "price": "36,000"
+   }
+  ],
+  "total": {
+   "cashprice": "100,000",
+   "changeprice": "26,000",
+   "total_price": "74,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "UDANG RE",
+    "price": "432,000",
+    "sub": {
+     "cnt": "2",
+     "nm": "=*LARGE*=="
+    },
+    "unitprice": "216,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "AYM GR JUN NJAN",
+    "price": "108,000",
+    "sub": {
+     "nm": "=*MEDIUM*="
+    }
+   },
+   {
+    "cnt": "1",
+    "nm": "SAPO TH SEAFOOD",
+    "price": "172,000",
+    "sub": {
+     "nm": "=*LARGE*=="
+    }
+   },
+   {
+    "cnt": "2",
+    "nm": "POCAI 3",
+    "price": "222,000",
+    "sub": {
+     "cnt": "2",
+     "nm": "=*MEDIUM*="
+    },
+    "unitprice": "111,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "GURAME FILLET M ASAM MANIS",
+    "price": "163,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "BIHUN GORENG JJ",
+    "price": "116,000",
+    "sub": {
+     "nm": "=*LARGE*=="
+    }
+   },
+   {
+    "cnt": "5",
+    "nm": "ICED TEA",
+    "price": "60,000",
+    "unitprice": "12,000"
+   },
+   {
+    "cnt": "7",
+    "nm": "NASI PUTIH",
+    "price": "70,000",
+    "unitprice": "10,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "1,343,000",
+   "tax_price": "142,358"
+  },
+  "total": {
+   "total_price": "1,565,938"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Cuka Apel Tetes",
+   "price": "198000",
+   "unitprice": "198000"
+  },
+  "sub_total": {
+   "subtotal_price": "198000"
+  },
+  "total": {
+   "cashprice": "200200",
+   "changeprice": "22000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Choco Devil",
+   "price": "15,909"
+  },
+  "sub_total": {
+   "subtotal_price": "15,909",
+   "tax_price": "1,591"
+  },
+  "total": {
+   "cashprice": "20,000",
+   "changeprice": "2,500",
+   "total_price": "17,500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "x2",
+    "nm": "1001-Choco Bun",
+    "price": "22.000",
+    "unitprice": "22.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "6001-Plastic Bag Small",
+    "price": "0",
+    "unitprice": "0"
+   }
+  ],
+  "total": {
+   "cashprice": "25.000",
+   "changeprice": "3.000",
+   "menuqty_cnt": "2",
+   "total_price": "22.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "BLACKCURRANT",
+    "price": "32,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "SPRITE",
+    "price": "32,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "GRILLED CALAMARI",
+    "price": "85,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "DINE FOR 2",
+    "price": "129,000",
+    "sub": {
+     "nm": "* DANISH FISH & CHIPS"
+    }
+   },
+   {
+    "nm": "* NEW YORK FISH & CHIPS"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "214,000",
+   "tax_price": "30,024"
+  },
+  "total": {
+   "total_price": "330,264"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "CHOCO PUFF",
+    "price": "29,091"
+   },
+   {
+    "cnt": "1",
+    "nm": "CREAMY BEEF CLS FTC",
+    "price": "42,727"
+   },
+   {
+    "cnt": "1",
+    "nm": "NEW ORIENTAL CHK RICE",
+    "price": "34,545"
+   },
+   {
+    "cnt": "1",
+    "nm": "LIPTON PITCHER",
+    "price": "54,545"
+   },
+   {
+    "cnt": "1",
+    "nm": "SC/P SUPER SUPREME",
+    "price": "47,273"
+   },
+   {
+    "cnt": "1",
+    "nm": "CB/P BLACK PEPP BEEF",
+    "price": "48,182"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "256,363",
+   "tax_price": "25,637"
+  },
+  "total": {
+   "total_price": "282,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "BASO TAHU",
+    "price": "*46000"
+   },
+   {
+    "nm": "NASI PUTIH",
+    "price": "*6000"
+   },
+   {
+    "nm": "BASO TAHU",
+    "price": "*46000"
+   },
+   {
+    "cnt": "2x",
+    "nm": "NASI PUTIH",
+    "price": "*12000"
+   }
+  ],
+  "total": {
+   "creditcardprice": "50–",
+   "total_price": "110000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1 x",
+   "nm": "TRIPPLE CHEESE",
+   "price": "17,000",
+   "unitprice": "17,000"
+  },
+  "sub_total": {
+   "subtotal_price": "17,000"
+  },
+  "total": {
+   "cashprice": "22,000",
+   "changeprice": "5,000",
+   "total_price": "17,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Lemon Tea (L)",
+    "price": "25,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Extra Jelly Lychee",
+    "price": "5,000"
+   }
+  ],
+  "total": {
+   "cashprice": "30.000",
+   "changeprice": "0",
+   "total_price": "30.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "x2",
+    "nm": "1001-Choco Bun",
+    "price": "22.000",
+    "unitprice": "22.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "6001-Plastic Bag Small",
+    "price": "0",
+    "unitprice": "0"
+   }
+  ],
+  "total": {
+   "cashprice": "22.000",
+   "menuqty_cnt": "2",
+   "total_price": "22.000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "Viet Milk Coffee",
+   "price": "25.000",
+   "sub": [
+    {
+     "nm": "+Ice"
+    },
+    {
+     "nm": "+M"
+    }
+   ]
+  },
+  "sub_total": {
+   "subtotal_price": "25.000"
+  },
+  "total": {
+   "cashprice": "25.000",
+   "changeprice": "0",
+   "total_price": "25.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "x2",
+    "nm": "3002-Kyoto Choco Mochi",
+    "price": "28.000",
+    "unitprice": "14.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "1001-Choco Bun",
+    "price": "22.000",
+    "unitprice": "22.000"
+   },
+   {
+    "cnt": "x2",
+    "nm": "6001-Plastic Bag Small",
+    "price": "0",
+    "unitprice": "0"
+   }
+  ],
+  "total": {
+   "menuqty_cnt": "4",
+   "total_price": "50.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1x",
+    "nm": "Chocolate Log Cake",
+    "price": "115,000",
+    "unitprice": "115,000"
+   },
+   {
+    "cnt": "1x",
+    "nm": "Snowman Cake Chocolate",
+    "price": "60,000",
+    "unitprice": "60,000"
+   },
+   {
+    "cnt": "2x",
+    "nm": "Strawberry Log Cake",
+    "price": "210,000",
+    "unitprice": "105,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "385,000"
+  },
+  "total": {
+   "changeprice": "0",
+   "creditcardprice": "385,000",
+   "total_price": "385,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "COOKIES AND CREAM",
+   "price": "20,909"
+  },
+  "sub_total": {
+   "subtotal_price": "20.909",
+   "tax_price": "2.091"
+  },
+  "total": {
+   "cashprice": "25.000",
+   "changeprice": "2.000",
+   "total_price": "23.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1x",
+    "nm": "Kroket",
+    "price": "12.000",
+    "unitprice": "@12.000"
+   },
+   {
+    "cnt": "2x",
+    "nm": "Arem Arem",
+    "price": "24.000",
+    "unitprice": "@12.000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "Rp 36.000",
+   "tax_price": "Rp 3.600"
+  },
+  "total": {
+   "creditcardprice": "Rp 39.600",
+   "total_price": "Rp 39.600"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "3",
+    "nm": "Nasi Putih",
+    "price": "30.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Nasi Tambah",
+    "price": "7.000"
+   },
+   {
+    "cnt": "2",
+    "nm": "Ayam Pop",
+    "price": "40.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Samabal SP",
+    "price": "11.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Sambal Gabus Asin Cb",
+    "price": "18.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Kerupuk Kuah",
+    "price": "15.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Ikan Bawal Besa",
+    "price": "28.500"
+   },
+   {
+    "cnt": "1",
+    "nm": "Telur Dadar",
+    "price": "10.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Teh Es",
+    "price": "7.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Teh Manis",
+    "price": "9.000"
+   },
+   {
+    "cnt": "1",
+    "nm": "Es Batu",
+    "price": "4.000"
+   }
+  ],
+  "sub_total": {
+   "service_price": "17.950",
+   "subtotal_price": "179.500",
+   "tax_price": "17.950"
+  },
+  "total": {
+   "cashprice": "159.000",
+   "changeprice": "20.000",
+   "total_price": "197.450"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "Cheezemania",
+    "price": "9,500"
+   },
+   {
+    "cnt": "1",
+    "nm": "Mamamia",
+    "price": "12,500"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "22,000"
+  },
+  "total": {
+   "cashprice": "52,000",
+   "changeprice": "30,000",
+   "menuqty_cnt": "2",
+   "menutype_cnt": "2",
+   "total_price": "22,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "PHO TAI CHIN",
+   "price": "36,500"
+  },
+  "sub_total": {
+   "subtotal_price": "36,500",
+   "tax_price": "3,650"
+  },
+  "total": {
+   "creditcardprice": "40,150",
+   "total_price": "40,150"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1 x",
+    "nm": "STIX ECLAIRS",
+    "price": "19,000",
+    "unitprice": "19,000"
+   },
+   {
+    "cnt": "1 x",
+    "nm": "ALMOND CREAM CHEESE",
+    "price": "28,000",
+    "unitprice": "28,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "47,000"
+  },
+  "total": {
+   "changeprice": "0",
+   "creditcardprice": "47,000",
+   "total_price": "47,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "XXL Crnspy Chicken",
+   "price": "40,000",
+   "sub": {
+    "cnt": "1",
+    "nm": "- Pedas sedikit",
+    "price": "0"
+   }
+  },
+  "sub_total": {
+   "subtotal_price": "40.000"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "10,000",
+   "menuqty_cnt": "1",
+   "total_price": "40,000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "CIRENG PANDAWA",
+   "price": "26,818"
+  },
+  "sub_total": {
+   "subtotal_price": "26,818",
+   "tax_price": "2,681"
+  },
+  "total": {
+   "cashprice": "29,500",
+   "menuqty_cnt": "1",
+   "menutype_cnt": "1",
+   "total_price": "29,500"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "BAKSO. BNGKS",
+    "price": "15.000"
+   },
+   {
+    "cnt": "6",
+    "nm": "GORENGAN",
+    "price": "6,000"
+   }
+  ],
+  "total": {
+   "cashprice": "30,000",
+   "changeprice": "9,000",
+   "total_price": "21,000"
+  }
+ },
+ {
+  "menu": {
+   "num": "901016",
+   "price": "240,000",
+   "unitprice": "60.000"
+  },
+  "total": {
+   "cashprice": "250.000",
+   "changeprice": "10.000",
+   "total_price": "4.00)240.000"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1 X",
+   "nm": "THAI ICED TEA (L)",
+   "price": "16,363",
+   "unitprice": "16,363"
+  },
+  "sub_total": {
+   "subtotal_price": "16,363",
+   "tax_price": "1,636"
+  },
+  "total": {
+   "menuqty_cnt": "1",
+   "total_price": "17,999"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "E S",
+    "price": "O"
+   },
+   {
+    "nm": "S",
+    "price": "28,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "TAHU GORENG",
+    "price": "17,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "CAKWE",
+    "price": {
+     "cnt": "1",
+     "nm": "PHO TAI CHIN R)"
+    }
+   },
+   {
+    "cnt": "1",
+    "nm": "TEA",
+    "price": "11,000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "119,000",
+   "tax_price": "8,330"
+  },
+  "total": {
+   "creditcardprice": "140,063",
+   "total_price": "140,063"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "BASO TAHU",
+    "price": "43,181-",
+    "unitprice": "43,181-"
+   },
+   {
+    "cnt": "1",
+    "nm": "ES JERUK",
+    "price": "13,000",
+    "unitprice": "13.000"
+   }
+  ],
+  "sub_total": {
+   "subtotal_price": "56,181-",
+   "tax_price": "5,618"
+  },
+  "total": {
+   "cashprice": "62,000",
+   "changeprice": "201",
+   "total_price": "61,799"
+  }
+ },
+ {
+  "menu": {
+   "cnt": "1",
+   "nm": "BBQ Chicken",
+   "price": "41,000",
+   "sub": {
+    "cnt": "1",
+    "nm": "- Tidak Pedas",
+    "price": "0"
+   }
+  },
+  "sub_total": {
+   "subtotal_price": "41,000"
+  },
+  "total": {
+   "cashprice": "50,000",
+   "changeprice": "9,000",
+   "menuqty_cnt": "1",
+   "total_price": "41,000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "2",
+    "nm": "BUBUR GO",
+    "price": "40.000"
+   },
+   {
+    "nm": "PUYUH GO",
+    "price": "6.000"
+   },
+   {
+    "cnt": "3",
+    "nm": "SATE ATI GO",
+    "price": "9.000"
+   }
+  ],
+  "total": {
+   "cashprice": "55.000",
+   "menuqty_cnt": "6.00xITEMS",
+   "total_price": "55.000"
+  }
+ },
+ {
+  "menu": [
+   {
+    "nm": "FOOD"
+   },
+   {
+    "nm": "Quality/K",
+    "price": "79,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "TRUFFFLE GREAM",
+    "price": "77,000"
+   },
+   {
+    "cnt": "1",
+    "nm": "EARL GREY MILK TEA",
+    "price": "59,000"
+   }
+  ],
+  "sub_total": {
+   "service_price": "12,900",
+   "subtotal_price": "215,000",
+   "tax_price": "22,790"
+  },
+  "total": {
+   "total_price": "250,690"
+  }
+ },
+ {
+  "menu": [
+   {
+    "cnt": "1",
+    "nm": "FL-Xmas 30 Off",
+    "price": "68,180",
+    "sub": [
+     {
+      "cnt": "1",
+      "nm": "PAKET SLICES",
+      "price": "0"
+     },
+     {
+      "cnt": "1",
+      "nm": "FL Cake - French Vanilla SLC",
+      "price": "0"
+     },
+     {
+      "cnt": "1",
+      "nm": "PAKET SLICES",
+      "price": "0"
+     },
+     {
+      "cnt": "1",
+      "nm": "FL Cake - Green",
+      "price": "0"
+     }
+    ]
+   },
+   {
+    "cnt": "1",
+    "nm": "PAKET SLICES",
+    "price": "0"
+   },
+   {
+    "cnt": "1",
+    "nm": "FL Cake - Belgium",
+    "price": "0"
+   }
+  ],
+  "sub_total": {
+   "nm": "BIAYA TAMBAHAN",
+   "price": "6,818",
+   "subtotal_price": "75,000"
+  },
+  "total": {
+   "changeprice": "0",
+   "creditcardprice": "75,000",
+   "total_price": "75,000"
+  }
+ }
+]

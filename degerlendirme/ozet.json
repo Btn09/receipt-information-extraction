@@ -1,0 +1,77 @@
+{
+  "Donut, yayınlanan CORD modeli": {
+    "temel_alanlar": {
+      "kesinlik": 0.8889925373134329,
+      "duyarlilik": 0.9102196752626552,
+      "f1": 0.8994808872109485
+    },
+    "tum_alanlar": {
+      "kesinlik": 0.8754833720030936,
+      "duyarlilik": 0.8700999231360492,
+      "f1": 0.8727833461835004
+    },
+    "toplam_tutar_dogrulugu": 0.9789473684210527,
+    "toplamli_fis": 95,
+    "alan_bazinda_f1": {
+      "menu.cnt": 0.954337899543379,
+      "menu.nm": 0.7665369649805447,
+      "menu.price": 0.9169960474308301,
+      "sub_total.subtotal_price": 0.9465648854961831,
+      "sub_total.tax_price": 0.942528735632184,
+      "total.cashprice": 0.9264705882352942,
+      "total.changeprice": 0.9739130434782608,
+      "total.total_price": 0.96875
+    },
+    "sn_fis": 0.15
+  },
+  "Qwen2.5-VL 7B (sıfır eğitim)": {
+    "temel_alanlar": {
+      "kesinlik": 0.7501963864886095,
+      "duyarlilik": 0.9121298949379179,
+      "f1": 0.8232758620689654
+    },
+    "tum_alanlar": {
+      "kesinlik": 0.7501963864886095,
+      "duyarlilik": 0.7340507302075326,
+      "f1": 0.742035742035742
+    },
+    "toplam_tutar_dogrulugu": 0.9894736842105263,
+    "toplamli_fis": 95,
+    "alan_bazinda_f1": {
+      "menu.cnt": 0.8722109533468559,
+      "menu.nm": 0.7824427480916031,
+      "menu.price": 0.8700787401574802,
+      "sub_total.subtotal_price": 0.7710843373493975,
+      "sub_total.tax_price": 0.4895104895104894,
+      "total.cashprice": 0.8461538461538461,
+      "total.changeprice": 0.8148148148148149,
+      "total.total_price": 0.964102564102564
+    },
+    "sn_fis": 3.74
+  },
+  "Donut, kendi ince ayarım": {
+    "temel_alanlar": {
+      "kesinlik": 0.8954635108481263,
+      "duyarlilik": 0.8672397325692455,
+      "f1": 0.881125667151868
+    },
+    "tum_alanlar": {
+      "kesinlik": 0.8714759535655058,
+      "duyarlilik": 0.8078401229823213,
+      "f1": 0.8384523334662943
+    },
+    "toplam_tutar_dogrulugu": 0.9263157894736842,
+    "toplamli_fis": 95,
+    "alan_bazinda_f1": {
+      "menu.cnt": 0.8873239436619719,
+      "menu.nm": 0.78714859437751,
+      "menu.price": 0.934156378600823,
+      "sub_total.subtotal_price": 0.8769230769230768,
+      "sub_total.tax_price": 0.8333333333333334,
+      "total.cashprice": 0.9172932330827068,
+      "total.changeprice": 0.9734513274336283,
+      "total.total_price": 0.9214659685863874
+    },
+    "sn_fis": 0.15
+  }
+}

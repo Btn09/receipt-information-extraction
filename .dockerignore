@@ -1,0 +1,8 @@
+.venv/
+data/
+__pycache__/
+.git/
+tests/
+degerlendirme/
+ornekler/
+.pytest_tmp/

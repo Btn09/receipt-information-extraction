@@ -1,82 +1,85 @@
-# Fiş Bilgi Çıkarma: Fotoğraftan Ürünler ve Toplamlar
+# Receipt Information Extraction: Items and Totals from Photos
 
-Market ve restoran fişlerinin fotoğrafından ürün adlarını, adetleri, fiyatları, ara toplamı, vergiyi, toplamı, ödenen
-nakdi ve para üstünü yapılandırılmış veri (JSON) olarak çıkaran bir sistem. Masraf yönetimi, muhasebe ve sigorta gibi
-alanlarda fişlerin elle girilmesi yerine.
+**English** | [Türkçe](README.tr.md)
 
-Üç yaklaşımı karşılaştırdım:
+A system that extracts item names, quantities, prices, subtotal, tax, total, cash paid and change from photos of grocery and
+restaurant receipts as structured data (JSON). It replaces manual entry of receipts in areas such as expense management,
+accounting and insurance.
 
-| Yöntem | Ne yapıyor |
+I compared three approaches:
+
+| Method | What it does |
 | --- | --- |
-| **Donut, kendi ince ayarım** | Belge anlama modeli `donut-base`'i CORD eğitim setiyle 20 tur eğittim (RTX 5070 Ti'de 45 dk). OCR yok: model görüntüden doğrudan JSON yazıyor |
-| Donut, yayınlanan CORD modeli | Model sahiplerinin aynı veriyle eğitip yayınladığı model, karşılaştırma için üst referans |
-| Qwen2.5-VL 7B, sıfır eğitim | Genel amaçlı görsel dil modeline (Ollama) fiş gösterilip JSON isteniyor; hiç eğitim yok |
+| **Donut, my own fine-tuning** | I trained the document understanding model `donut-base` on the CORD training set for 20 epochs (45 min on an RTX 5070 Ti). No OCR: the model writes JSON directly from the image |
+| Donut, published CORD model | The model trained and released by the model authors on the same data, as an upper reference |
+| Qwen2.5-VL 7B, zero-shot | A general-purpose vision-language model (Ollama) is shown the receipt and asked for JSON; no training at all |
 
-Ayrıca çıkarılan veriye bir **tutarlılık kontrolü** ekledim: kalemlerin toplamı fişteki ara toplamla tutmuyorsa fiş
-"elle kontrol" olarak işaretleniyor.
+I also added a **consistency check** on the extracted data: if the sum of the items does not match the subtotal on the
+receipt, the receipt is flagged for "manual review".
 
-## Veri
+## Data
 
-[CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2): Endonezya'dan 1.000 fiş (800 eğitim, 100 doğrulama,
-100 test). Her fişte ürünler ve toplam alanları etiketli. Eğitim turlarının seçimi doğrulama setinde, aşağıdaki sonuçlar
-test setinde.
+[CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2): 1,000 receipts from Indonesia (800 training, 100
+validation, 100 test). Items and total fields are labeled on every receipt. The training epoch was selected on the
+validation set; the results below are on the test set.
 
-## Ölçüm
+## Evaluation
 
-- **Alan F1:** Tahmin ve etiket (alan, değer) çiftlerine açılıp karşılaştırılıyor; ürünlerin sırası önemsenmiyor. Sayısal
-  değerlerde yalnızca rakamlar karşılaştırılıyor (`25,000` ile `Rp 25.000` aynı), metinlerde boşluk ve harf büyüklüğü
-  normalleştiriliyor.
-- **Temel alanlar:** Üç yöntemin de çıkarmaya çalıştığı 8 alan (ürün adı, adet, fiyat, ara toplam, vergi, toplam, nakit,
-  para üstü). Sıfır eğitimli model CORD'un bütün alan adlarını bilmediği için karşılaştırma bunlar üzerinden.
-- **Toplam tutar doğruluğu:** İş açısından en önemli alan; etiketinde toplam olan 95 fişte.
+- **Field F1:** prediction and label are flattened into (field, value) pairs and compared; item order is ignored. For
+  numeric values only the digits are compared (`25,000` and `Rp 25.000` are the same); for text, whitespace and letter case
+  are normalized.
+- **Core fields:** the 8 fields that all three methods try to extract (item name, quantity, price, subtotal, tax, total,
+  cash, change). Since the zero-shot model does not know all of CORD's field names, the comparison is done on these.
+- **Total amount accuracy:** the most important field from a business point of view; measured on the 95 receipts whose
+  label contains a total.
 
-## Sonuçlar (test, 100 fiş)
+## Results (test, 100 receipts)
 
-| Yöntem | Temel alan F1 | Kesinlik | Duyarlılık | Tüm alanlar F1 | Toplam tutar doğru | Süre/fiş |
+| Method | Core field F1 | Precision | Recall | All fields F1 | Total correct | Time/receipt |
 | --- | --- | --- | --- | --- | --- | --- |
-| Donut, yayınlanan model | **0,899** | 0,889 | 0,910 | **0,873** | 93/95 | **0,15 sn** |
-| **Donut, kendi ince ayarım** | 0,881 | **0,895** | 0,867 | 0,838 | 88/95 | **0,15 sn** |
-| Qwen2.5-VL 7B, sıfır eğitim | 0,823 | 0,750 | **0,912** | 0,742 | **94/95** | 3,74 sn |
+| Donut, published model | **0.899** | 0.889 | 0.910 | **0.873** | 93/95 | **0.15 s** |
+| **Donut, my own fine-tuning** | 0.881 | **0.895** | 0.867 | 0.838 | 88/95 | **0.15 s** |
+| Qwen2.5-VL 7B, zero-shot | 0.823 | 0.750 | **0.912** | 0.742 | **94/95** | 3.74 s |
 
-Süreler RTX 5070 Ti'de; Docker imajında işlemciyle kendi modelim fiş başına 2,4 saniye.
+Times are on an RTX 5070 Ti; in the Docker image, my own model takes 2.4 seconds per receipt on the CPU.
 
-![alan bazında F1](degerlendirme/grafikler/alan_f1.png)
+![F1 by field](degerlendirme/grafikler/alan_f1.png)
 
-### Ne öğrendim
+### What I learned
 
-- **45 dakikalık eğitim, yayınlanan modele çok yaklaştı:** temel alanlarda 0,881'e karşı 0,899. Fark en çok ara toplam,
-  vergi ve adette; toplam tutarı 95 fişin 88'inde doğru okudu (yayınlanan model 93). Doğrulama F1'i 13. turdan sonra
-  artmadı; daha uzun eğitimden çok veri artırma (döndürme, bulanıklaştırma) fayda sağlayabilir.
-- **Hiç eğitilmemiş genel model toplamı en iyi okuyan oldu** (95'te 94), ama kesinliği düşük: fişte olmayan alanları
-  dolduruyor. Etiketinde para üstü ya da nakit olmayan fişlere 27 kez para üstü, 22 kez nakit tutarı ekledi; vergi
-  alanında F1 yalnızca 0,49. Bir de 25 kat yavaş.
-- **Ürün adları her yöntemde en zor alan** (F1 0,77-0,79): kısaltılmış, yarı okunur Endonezce ürün adlarında tek bir
-  harf hatası alanı yanlış yapıyor.
-- **Seçim ihtiyaca göre:** Sadece toplam tutar lazımsa (ör. masraf onayı) eğitimsiz genel model yeterli. Kalem bazında
-  veri lazımsa (ör. stok, muhasebe kaydı) ince ayarlı Donut hem daha doğru hem 25 kat hızlı.
+- **45 minutes of training came very close to the published model:** 0.881 vs 0.899 on core fields. The gap is largest on
+  subtotal, tax and quantity; it read the total correctly on 88 of 95 receipts (published model: 93). Validation F1 did not
+  improve after epoch 13; data augmentation (rotation, blur) would probably help more than longer training.
+- **The untrained general model read the total best** (94 of 95), but its precision is low: it fills in fields that are not
+  on the receipt. On receipts whose label has no change or cash amount, it added change 27 times and cash 22 times; F1 on
+  the tax field is only 0.49. It is also 25 times slower.
+- **Item names are the hardest field for every method** (F1 0.77-0.79): in abbreviated, half-legible Indonesian item names,
+  a single wrong letter makes the field wrong.
+- **The choice depends on the need:** if only the total is needed (e.g. expense approval), the untrained general model is
+  enough. If item-level data is needed (e.g. inventory, accounting entries), the fine-tuned Donut is both more accurate and
+  25 times faster.
 
-![eğitim](degerlendirme/grafikler/egitim.png)
+![training](degerlendirme/grafikler/egitim.png)
 
-### Tutarlılık kontrolü işe yarıyor mu?
+### Does the consistency check work?
 
-Kural: kalemlerin toplamı ara toplamdan (yoksa toplamdan) %1'den fazla farklıysa fiş insana gönderiliyor.
-Kendi modelimde:
+Rule: if the sum of the items differs from the subtotal (or the total, if there is no subtotal) by more than 1%, the receipt
+is sent to a person. With my own model:
 
 | | |
 | --- | --- |
-| İşaretlenen fiş | %21 |
-| İşaretlenenlerden gerçekten hatalı olan | %86 |
-| Toplamı yanlış okunan fişlerden yakalanan | 7'de 5 (%71) |
-| En az bir alanı hatalı fişlerden yakalanan | %36 |
+| Receipts flagged | 21% |
+| Flagged receipts that actually have an error | 86% |
+| Receipts with a misread total that were caught | 5 of 7 (71%) |
+| Receipts with at least one wrong field that were caught | 36% |
 
-İşaretleme isabetli (boşa alarm az) ve toplam hatalarının çoğunu yakalıyor; ama bir ürün adındaki harf hatası toplamı
-bozmadığı için her hatayı yakalayamıyor. Sıfır eğitimli modelin tek yanlış toplamını (334.000 yerine 334.011) kural
-yakalayamadı.
+Flagging is precise (few false alarms) and catches most total errors; but a typo in an item name does not break the sum, so
+it cannot catch every error. The rule could not catch the zero-shot model's only wrong total (334,011 instead of 334,000).
 
-## API ve demo
+## API and demo
 
-Eğitilmiş model ağırlıkları (809 MB) [Releases](../../releases) altında. `models/donut-cord/` klasörüne açın; klasör
-yoksa servis yayınlanan CORD modelini indirip kullanıyor.
+The trained model weights (809 MB) are under [Releases](../../releases). Extract them to `models/donut-cord/`; if the folder
+does not exist, the service downloads and uses the published CORD model.
 
 ```bash
 uvicorn api.app:app      # http://127.0.0.1:8000/docs
@@ -92,57 +95,59 @@ curl -F "dosya=@ornekler/fis_1.jpg" http://127.0.0.1:8000/fis
  "toplam": "11,000", "tutarlilik": {"durum": "tutarli", "kalem_toplami": 11000.0, "hedef": 11000.0}, "...": "..."}
 ```
 
-`YONTEM=vlm` ile Qwen2.5-VL kullanılabilir (Ollama'da `qwen2.5vl:7b` gerekli).
+(`kalemler`: items, `toplam`: total, `tutarlilik`: consistency check, here consistent.)
 
-Docker ile (model `models/donut-cord/` altındayken):
+Qwen2.5-VL can be used with `YONTEM=vlm` (requires `qwen2.5vl:7b` in Ollama).
+
+With Docker (with the model under `models/donut-cord/`):
 
 ```bash
 docker build -t fis-okuma .
 docker run -p 8000:8000 fis-okuma
 ```
 
-## Çalıştırma
+## Running
 
 ```bash
 pip install -r requirements.txt
 python -c "from huggingface_hub import snapshot_download as s; s('naver-clova-ix/cord-v2', repo_type='dataset', local_dir='data/cord-v2')"
-python -m src.egit_donut --tur 20          # ~45 dakika, en iyi model models/donut-cord
-python -m src.degerlendir                  # üç yöntem, test seti
-python -m src.analiz                       # tutarlılık analizi ve grafikler
-pytest                                     # model gerektirmeyen testler
+python -m src.egit_donut --tur 20          # ~45 minutes, best model in models/donut-cord
+python -m src.degerlendir                  # three methods, test set
+python -m src.analiz                       # consistency analysis and figures
+pytest                                     # tests that need no model
 ```
 
-## Klasör yapısı
+## Project structure
 
 ```
 src/
-  veri.py          CORD okuma
-  donut.py         Donut çıkarıcı, JSON <-> etiketli dizi dönüşümü
-  egit_donut.py    ince ayar
-  vlm.py           Qwen2.5-VL ile sıfır eğitim
-  metrikler.py     alan F1, toplam tutar doğruluğu
-  degerlendir.py   karşılaştırma
-  cikarim.py       standart çıktı, sayı okuma, tutarlılık kontrolü
-  analiz.py        tutarlılık analizi, grafikler
-api/app.py         FastAPI servisi
-demo.py            Gradio arayüzü
-degerlendirme/     her yöntemin tahminleri, özet, eğitim kaydı, grafikler
-tests/             birim ve API testleri
+  veri.py          CORD loading
+  donut.py         Donut extractor, JSON <-> tagged sequence conversion
+  egit_donut.py    fine-tuning
+  vlm.py           zero-shot with Qwen2.5-VL
+  metrikler.py     field F1, total amount accuracy
+  degerlendir.py   comparison
+  cikarim.py       standard output, number parsing, consistency check
+  analiz.py        consistency analysis, figures
+api/app.py         FastAPI service
+demo.py            Gradio interface
+degerlendirme/     predictions of each method, summary, training log, figures
+tests/             unit and API tests
 ```
 
-## Sınırlamalar
+## Limitations
 
-- Veri Endonezya fişleri; Türkçe fişlerde (farklı düzen, KDV satırları, ÖKC formatı) model yeniden eğitilmeli.
-  Eğitim kodu bunun için hazır, gereken etiketli Türkçe fiş verisi.
-- Fotoğraflar çoğunlukla düz ve okunaklı; buruşuk, eğik ya da ışığı kötü fişlerde başarı düşer.
-- Tutarlılık kuralı yalnızca toplamlara bakıyor; ürün adı hataları için bir sözlük ya da ürün kataloğu eşleştirmesi gerekir.
+- The data is Indonesian receipts; for Turkish receipts (different layout, VAT lines, cash register format) the model must
+  be retrained. The training code is ready for this; what is needed is labeled Turkish receipt data.
+- The photos are mostly flat and legible; performance drops on crumpled, tilted or poorly lit receipts.
+- The consistency rule only looks at totals; item name errors would need matching against a dictionary or product catalog.
 
-## Kaynaklar ve lisanslar
+## References and licenses
 
-- G. Kim ve ark. *OCR-free Document Understanding Transformer.* ECCV 2022 (Donut, MIT lisansı).
-- S. Park ve ark. *CORD: A Consolidated Receipt Dataset for Post-OCR Parsing.* NeurIPS 2019 Workshop (CC BY 4.0).
-- `ornekler/` klasöründeki üç fiş CORD test setinden alındı.
+- G. Kim et al. *OCR-free Document Understanding Transformer.* ECCV 2022 (Donut, MIT license).
+- S. Park et al. *CORD: A Consolidated Receipt Dataset for Post-OCR Parsing.* NeurIPS 2019 Workshop (CC BY 4.0).
+- The three receipts in `ornekler/` are from the CORD test set.
 
-## Yazar
+## Author
 
-Batın Dikilitaş, Kocaeli Üniversitesi Yapay Zeka ve Makine Öğrenmesi
+Batın Dikilitaş, Kocaeli University, Artificial Intelligence and Machine Learning

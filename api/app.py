@@ -49,7 +49,7 @@ async def lifespan(app):
     durum.clear()
 
 
-app = FastAPI(title="Fiş Bilgi Çıkarma", lifespan=lifespan)
+app = FastAPI(title="Receipt Information Extraction", lifespan=lifespan)
 
 
 @app.post("/fis", response_model=Fis)

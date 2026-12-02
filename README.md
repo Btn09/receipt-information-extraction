@@ -102,8 +102,8 @@ Qwen2.5-VL can be used with `YONTEM=vlm` (requires `qwen2.5vl:7b` in Ollama).
 With Docker (with the model under `models/donut-cord/`):
 
 ```bash
-docker build -t fis-okuma .
-docker run -p 8000:8000 fis-okuma
+docker build -t receipt-information-extraction .
+docker run -p 8000:8000 receipt-information-extraction
 ```
 
 ## Running

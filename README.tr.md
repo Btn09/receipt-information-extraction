@@ -99,8 +99,8 @@ curl -F "dosya=@ornekler/fis_1.jpg" http://127.0.0.1:8000/fis
 Docker ile (model `models/donut-cord/` altındayken):
 
 ```bash
-docker build -t fis-okuma .
-docker run -p 8000:8000 fis-okuma
+docker build -t receipt-information-extraction .
+docker run -p 8000:8000 receipt-information-extraction
 ```
 
 ## Çalıştırma

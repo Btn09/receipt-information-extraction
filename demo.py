@@ -30,8 +30,8 @@ def oku(goruntu):
     return kalemler, ozet
 
 
-with gr.Blocks(title="Fiş Bilgi Çıkarma") as arayuz:
-    gr.Markdown("## Fiş Bilgi Çıkarma\nFiş fotoğrafından ürünleri ve toplamları çıkarır (OCR kullanmadan, Donut).")
+with gr.Blocks(title="Receipt Information Extraction") as arayuz:
+    gr.Markdown("## Receipt Information Extraction\nFiş fotoğrafından ürünleri ve toplamları çıkarır (OCR kullanmadan, Donut).")
     with gr.Row():
         giris = gr.Image(type="pil", label="Fiş")
         with gr.Column():
